@@ -1,0 +1,61 @@
+body {
+    font-family: Arial, sans-serif;
+    border: 1px solid black;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 200px 1fr 1fr;
+    grid-template-rows: 80px 1fr 1fr 80px;
+    grid-template-areas:
+
+    "header header header"
+    "sidebar content1 content1"
+    "sidebar content2 content3"
+    "footer footer footer";
+
+    height: 100vh;
+    gap: 10px;
+}
+
+header
+{
+    grid-area: header;
+    background: greenyellow;
+    color: black;
+}
+
+nav
+{
+grid-area: sidebar;
+background: lightgreen;
+color: black;
+}
+
+main
+{
+    grid-area: content1;
+    background: lightgreen;
+    color: black;
+}
+
+.content2
+{
+    grid-area: content2;
+    background:lightgreen;
+    color: black;
+}
+
+.content3
+{
+    grid-area: content3;
+    background:lightgreen;
+    color:black;
+}
+
+footer
+{
+    grid-area: footer;
+    background:greenyellow;
+    color:black;
+}
